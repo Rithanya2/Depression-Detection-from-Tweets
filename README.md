@@ -28,4 +28,4 @@ Label Meaning:
 To automatically identify depression-related posts on social media platforms.
 
 ## Author
-Rithanya
+Rithanya K.T.K
